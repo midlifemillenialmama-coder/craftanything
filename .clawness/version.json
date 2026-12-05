@@ -1,0 +1,9 @@
+{
+  "version": "1.19.0",
+  "covered": [
+    "bash",
+    "python",
+    "rust"
+  ],
+  "updated": 1796514619.9742653
+}
